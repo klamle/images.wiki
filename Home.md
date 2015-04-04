@@ -1,4 +1,1 @@
-Welcome to the images wiki!
-
-
-/Users/kerilamle/Desktop/Stage 0 Mind Map.png
+![](https://plus.google.com/u/0/photos/116763050205248302129/albums/6133753324058426433/6133753328042671682?pid=6133753328042671682&oid=116763050205248302129)
